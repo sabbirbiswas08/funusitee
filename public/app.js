@@ -8,15 +8,15 @@
    └────────────────────────────────────────────────────────┘ */
 
 // ── 1. STORE INFO ──────────────────────────────────────────
-const STORE_NAME        = "YOUR STORE NAME";
+const STORE_NAME        = "cuzzy t shirt";
 
 // ── 2. PRODUCT INFO ────────────────────────────────────────
-const PRODUCT_NAME      = "YOUR PRODUCT NAME";
-const PRODUCT_DESCRIPTION = "YOUR PRODUCT DESCRIPTION — crafted to deliver real results. Order now and pay only when it arrives at your door.";
+const PRODUCT_NAME      = "as you want";
+const PRODUCT_DESCRIPTION = "High-quality custom t-shirts crafted to deliver real results. Order now and pay only when it arrives at your door.";
 
 // ── 3. PRICING ─────────────────────────────────────────────
-const PRICE_PER_UNIT    = 49;
-const CURRENCY          = "USD";          // e.g. "USD", "EUR", "BDT"
+const PRICE_PER_UNIT    = 800;
+const CURRENCY          = "BDT";          // e.g. "USD", "EUR", "BDT"
 
 // ── 4. VARIANTS ────────────────────────────────────────────
 const VARIANTS = [
